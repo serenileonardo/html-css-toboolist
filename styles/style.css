@@ -1,0 +1,45 @@
+
+
+/* Regole per la pagina */
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.container {
+    width: 600px;
+    margin: 0 auto;
+
+}
+
+.header {
+    display: block;
+    line-height: 85px;
+    background-color: white;
+
+}
+
+.title {
+    vertical-align: middle;
+    display: inline-block;
+    font-style: bold;
+}
+
+.logo-img-tr {
+    vertical-align: middle;
+}
+
+.body {
+    background-color: rgb(243, 240, 240);
+}
+
+.container {
+    background-color: white;
+    padding: 170px;
+    
+}
+
+.button {
+    padding-bottom: 1px white;
+}
